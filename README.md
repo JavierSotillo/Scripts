@@ -33,6 +33,7 @@ The [`Julia/`](Julia) folder contains a PCA and a heatmap of *Anisakis* excretor
 | Article | Folder |
 |---|---|
 | Mutengo et al. (2026) *PLoS Negl Trop Dis* 20(10): e0014013. [doi:10.1371/journal.pntd.0014013](https://doi.org/10.1371/journal.pntd.0014013) | [`papers/Mutengo2026_Shaematobium-Lusaka`](papers/Mutengo2026_Shaematobium-Lusaka) |
+| Mutengo et al. Diagnostic accuracy of molecular and non-molecular assays for urogenital schistosomiasis in Zambian schoolchildren. *Trop Med Health* (under review) | [`papers/Mutengo2026_LAMP-diagnostic-accuracy`](papers/Mutengo2026_LAMP-diagnostic-accuracy) |
 
 ## Requirements
 
